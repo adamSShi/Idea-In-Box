@@ -1,0 +1,26 @@
+{
+  "name": "idea-in-box",
+  "version": "0.1.0",
+  "description": "A local-first CLI for safely putting ideas down and returning to your focus.",
+  "type": "module",
+  "bin": {
+    "idea": "./bin/idea.js"
+  },
+  "scripts": {
+    "start": "node ./bin/idea.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@inquirer/prompts": "^7.10.1"
+  }
+}

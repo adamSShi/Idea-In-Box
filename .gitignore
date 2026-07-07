@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+data/ideas.json
+data/*.tmp
+node_modules/
+*.log
+.npm-cache/
+*.tgz
